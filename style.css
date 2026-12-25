@@ -1,9 +1,6 @@
 @font-face {
-  font-family: 'Edu VIC WA NT Hand';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(https://gstatic.com) format('truetype');
+    font-family: "Nasalization";
+    src: url("Nasalization.ttf") format("truetype");
 }
 
 
@@ -11,7 +8,7 @@ body {
     min-height: 100vh;
     margin: 0;
     background: url("U.P Menu Background.png") center / cover no-repeat fixed;
-    font-family: 'Edu VIC WA NT Hand', cursive, sans-serif;
+    font-family: "Nasalization", sans-serif;
 }
 
 body > * {
