@@ -1,12 +1,11 @@
-<style>
 @import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
-</style>
 
 
 body {
+    font-family: 'Edu VIC WA NT Hand', cursive, sans-serif;
     min-height: 100vh;
     margin: 0;
-    background: linear-gradient(to top, #00ff73, #6cffbb);
+    background: url("U.P Menu Background.png") center / cover no-repeat fixed;
 }
 
 body > * {
