@@ -7,7 +7,6 @@ body {
     min-height: 100vh;
     margin: 0;
     background: linear-gradient(to top, #00ff73, #6cffbb);
-    font-family: "Nasalization", sans-serif;
 }
 
 body > * {
