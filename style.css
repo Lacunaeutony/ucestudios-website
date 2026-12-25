@@ -2,10 +2,10 @@
 
 
 body {
-    font-family: 'Edu VIC WA NT Hand', cursive, sans-serif;
     min-height: 100vh;
     margin: 0;
     background: url("U.P Menu Background.png") center / cover no-repeat fixed;
+    font-family: 'Edu VIC WA NT Hand', cursive, sans-serif;
 }
 
 body > * {
